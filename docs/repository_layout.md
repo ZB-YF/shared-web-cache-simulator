@@ -15,7 +15,7 @@ The revised-assignment evaluation is the main experiment, so its results and fig
 
 The [migration manifest](layout_migration.json) records each moved file, its previous and current path, and its original SHA256. Markdown navigation and explanatory text were updated; result CSVs, original configurations, generated traces and images retain their original bytes. Input datasets and simulation algorithms were not changed. No original contribution was discarded.
 
-`results/` remains the home for local reruns and preserved reference-validation outputs. New experiment commands use fresh directories there so the published evidence is not overwritten. `reports/` contains reusable architecture and Custom design explanations; final integrated report and video drafts remain in the maintainer's private folder. E provides data analysis; A writes the integrated report.
+`results/` remains the home for local reruns and preserved reference-validation outputs. New experiment commands use fresh directories there so the published evidence is not overwritten. `reports/` contains the published [technical report](../reports/technical_report.pdf), its [Word copy](../reports/technical_report.docx), print figures under `reports/figures/technical_report/`, and reusable architecture and Custom design explanations. E provides data analysis; A authors the integrated report. Working drafts and video/presentation scripts remain in the maintainer's private folder. See [report version notes](../reports/README.md) for the matching source snapshots and reproduction links.
 
 ## Historical paths are intentional in evidence
 

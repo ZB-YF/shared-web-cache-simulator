@@ -52,7 +52,7 @@ The earlier 1000-run synthetic baseline was also checked during integration: all
 
 ## Publication and team handoff
 
-Program outputs, test evidence, generated figures and supporting run notes are public. E supplies data analysis; A authors and integrates the final 3–4 page report. The integrated report and video/presentation drafts remain private. B/C's accepted explanations and checks and D's accepted design and existing recording remain credited.
+Program outputs, test evidence, generated figures and supporting run notes are public. A's integrated four-page [technical report](../reports/technical_report.pdf) is now published; E supplies data analysis. Working drafts and video/presentation scripts remain private. The report's [publication notes](../reports/README.md) distinguish its formatting update from the historical checks recorded here; the 48-test suite was not rerun for report publication. B/C's accepted explanations and checks and D's accepted design and existing recording remain credited.
 
 ## Verification after directory reorganization
 

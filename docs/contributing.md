@@ -49,4 +49,4 @@ Use English for material intended for the public repository. Private discussion 
 5. For B/C, resolve review issues and merge the tested PR into main. For D/E, integrate the received English material, commit with appropriate attribution, and push as maintainer.
 6. Update status documents only for evidence actually received. Keep private planning and unreviewed raw deliveries outside the public repository.
 
-Do not delete original deliveries, edit reported numbers by hand, or claim team sign-off that has not happened. The integrated report and presentation drafts remain private. See [implementation and contribution status](development.md).
+Do not delete original deliveries, edit reported numbers by hand, or claim team sign-off that has not happened. A's integrated [technical report](../reports/technical_report.pdf) is published; working drafts and video/presentation scripts remain private. See [implementation and contribution status](development.md).

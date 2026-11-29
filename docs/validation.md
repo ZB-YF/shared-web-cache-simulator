@@ -1,6 +1,6 @@
 # Validation evidence
 
-The [program test report](../evaluation/test_report.md) summarizes the checks below. The latest [captured output](run_evidence_20261125/checks.txt) and [execution metadata](run_evidence_20261125/checks.json) record actual commands and exit codes. These reports and [run notes](../evaluation/findings.md) are public supporting evidence; the final four-page report and presentation drafts remain private.
+The [program test report](../evaluation/test_report.md) summarizes the checks below. The latest [captured output](run_evidence_20261125/checks.txt) and [execution metadata](run_evidence_20261125/checks.json) record actual commands and exit codes. These reports and [run notes](../evaluation/findings.md) support the published four-page [technical report](../reports/technical_report.pdf). A authors the integrated report; E supplies data analysis. Working drafts and video/presentation scripts remain private. Report publication changes formatting, assets, and documentation; it does not rerun or replace these dated checks. See the [publication and version notes](../reports/README.md).
 
 ## Current layout verification
 

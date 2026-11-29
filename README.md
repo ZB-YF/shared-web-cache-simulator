@@ -8,6 +8,7 @@ A university course project that replays local HTTP request traces through one s
 
 | Open | Contents |
 |---|---|
+| [Technical report](reports/technical_report.pdf) | Four-page integrated report; [editable Word copy](reports/technical_report.docx) and [version notes](reports/README.md) |
 | [Global results](evaluation/runs.csv) | All 72 workload/capacity/policy combinations and performance metrics |
 | [Client results](evaluation/per_client.csv) | 432 client rows; use mixed and 5242880 bytes for the required client comparison |
 | [Figures](evaluation/figures/) | Workload characteristics, policy comparisons, capacity effects, and mixed-client performance |
@@ -59,7 +60,7 @@ experiments/                  Required evaluation and supplementary experiment s
 data/reference/               Resources, reference trace, and expected CSVs
 data/workloads/provided/       Three instructor evaluation traces
 tests/                        CLI, policy, metric, input, and experiment checks
-reports/                      Architecture and Custom design source material
+reports/                      Published technical report, report figures, and design material
 docs/                         Requirements, interfaces, validation, and contributions
 results/reference/            Preserved 100 KiB reference outputs
 supplementary/synthetic/      Extra ten-seed experiments, figures, and findings
@@ -82,7 +83,7 @@ Published checks record **48 passing tests**. FIFO/LRU/LFU match all ten supplie
 | D | LA-GDSF design, prototype, scenarios, and preliminary experiments; existing recorded presentation segment retained |
 | E | Delivered workload, capacity, and client data analysis as source material for A's final report |
 
-**A is the sole GitHub maintainer. B/C submit through pull requests; D/E submit through Google Drive.** A reviews, integrates, tests, merges, and publishes. See [contributing](docs/contributing.md). The integrated report and video/presentation drafts remain private; public test reports and run notes are supporting evidence. [Report materials](reports/README.md) distinguish source contributions from the final report.
+**A is the sole GitHub maintainer. B/C submit through pull requests; D/E submit through Google Drive.** A reviews, integrates, tests, merges, and publishes. See [contributing](docs/contributing.md). A's integrated [technical report](reports/technical_report.pdf) is published; E supplies data analysis. Working drafts and video/presentation scripts remain private. [Report materials](reports/README.md) distinguish the final report from contributor sources and supporting test evidence.
 
 ## Additional experiments
 

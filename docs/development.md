@@ -31,7 +31,7 @@ B/C contribute through pull requests. D/E contribute through Google Drive, and A
 
 ## Report and presentation boundary
 
-E supplies data analysis; **A writes and assembles the final 3–4 page technical report** using the accepted code, results, and contributor explanations. The current integrated draft remains in the maintainer's private project folder and is not a published repository deliverable. The public [report materials](../reports/README.md) and [evaluation findings](../evaluation/findings.md) support that work.
+E supplies data analysis; **A authors and assembles the final 3–4 page technical report** using the accepted code, results, and contributor explanations. The four-page report is published as [PDF](../reports/technical_report.pdf) and [Word](../reports/technical_report.docx), with [version and reproduction notes](../reports/README.md). Working drafts remain in the maintainer's private project folder. The [evaluation findings](../evaluation/findings.md) remain supporting analysis.
 
 D's completed presentation segment is retained. Video scripts and presentation drafts remain private. The repository's [video page](../video/README.md) documents assignment requirements and verified publication status; it does not assert that a combined video or Brightspace submission has been completed.
 

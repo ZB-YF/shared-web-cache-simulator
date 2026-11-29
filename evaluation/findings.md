@@ -1,6 +1,6 @@
 # Findings from the instructor-provided traces
 
-These maintainer run notes summarize the [72-run fixed-trace snapshot](./) and its generated figures. E supplies data analysis; A writes and integrates the final 3–4 page report using contributor evidence. The integrated report and presentation drafts remain private. The [test report](test_report.md) records program verification; the older [synthetic findings](../supplementary/synthetic/findings.md) remain supplementary.
+These maintainer run notes summarize the [72-run fixed-trace snapshot](./) and its generated figures. E supplies data analysis; A authors and integrates the published four-page [technical report](../reports/technical_report.pdf) using contributor evidence. Working drafts and video/presentation scripts remain private. The [test report](test_report.md) records program verification; the older [synthetic findings](../supplementary/synthetic/findings.md) remain supplementary.
 
 ## Inputs and experiment design
 

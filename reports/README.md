@@ -1,6 +1,16 @@
-# Report source materials
+# Technical report and source materials
 
-**A writes and integrates the final 3–4 page technical report. E provides data analysis as an input to that report.** The integrated draft and video/presentation drafts remain in the maintainer's private project folder; they are not published here.
+**A authors and integrates the final 3–4 page technical report. E provides data analysis as an input to that report.** The four-page report is published as [PDF](technical_report.pdf) and [editable Word](technical_report.docx). Working drafts and video/presentation scripts remain in the maintainer's private project folder.
+
+The report's print figures are available as [capacity latency PNG](figures/technical_report/capacity_latency.png) / [SVG](figures/technical_report/capacity_latency.svg) and [workload popularity PNG](figures/technical_report/workload_popularity.png) / [SVG](figures/technical_report/workload_popularity.svg). They present the existing results; the original evaluation figures remain under [evaluation/figures/](../evaluation/figures/).
+
+## Versions and reproduction
+
+The experiments were recorded on November 25, 2026. The unchanged [run configuration](../evaluation/config.json) stores exact input and Python source hashes, rather than a Git commit ID. Its **33 original Python source hashes** match both source snapshot [`4ef0c55944988d2e92c3c30509e2459e0863095f`](https://github.com/ZB-YF/shared-web-cache-simulator/commit/4ef0c55944988d2e92c3c30509e2459e0863095f) and layout baseline [`0dbe27d451bc480f0682f26de7b79ce51d3d4e07`](https://github.com/ZB-YF/shared-web-cache-simulator/commit/0dbe27d451bc480f0682f26de7b79ce51d3d4e07). These are matching snapshots, not a claim that the configuration records the execution's Git HEAD.
+
+The layout change preserved numerical CSVs. The only later-added Python source is C's helper, [`docs/c_lfu_provided_20261125/compare_replay.py`](../docs/c_lfu_provided_20261125/compare_replay.py); its baseline path now points to `evaluation/`. The [reorganization audit](../evaluation/validation/reorganization_review.json) records that difference separately. Original configurations and dated evidence remain unchanged.
+
+This report publication changes report formatting, report assets, and documentation only. It does not change algorithms, input data, or experiment results. The **48 passing tests** are the previously [recorded checks](../evaluation/test_report.md); the suite was not rerun for this report publication. Follow [HOWTO](../HOWTO.md) to reproduce the experiments and use the full-precision [global CSV](../evaluation/runs.csv), [client CSV](../evaluation/per_client.csv), and [configuration](../evaluation/config.json) alongside the report. The final ZIP and all-member video remain separate submission steps.
 
 ## Main evaluation
 

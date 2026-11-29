@@ -1,6 +1,6 @@
 # How to run and reproduce the project
 
-The published **[72-run main evaluation](evaluation/)** contains the required result CSVs, workload characterization, figures, and test evidence. The older [ten-seed synthetic study](supplementary/synthetic/) is additional evidence.
+The published **[72-run main evaluation](evaluation/)** contains the required result CSVs, workload characterization, figures, and test evidence. The integrated [technical report](reports/technical_report.pdf) and its [version notes](reports/README.md) explain the selected comparisons. The older [ten-seed synthetic study](supplementary/synthetic/) is additional evidence.
 
 ## Requirements and setup
 
@@ -111,4 +111,4 @@ This pipeline generates four synthetic workloads, five capacities, five policy/a
 
 A nonempty output error preserves existing files; choose a new directory. Invalid metadata, unknown requested resources, non-GET requests, and timezone-free timestamps are rejected. A missing Matplotlib import affects plotting only. No resource URL is fetched over the network.
 
-The package must include code, this HOWTO, README, inputs, scripts, result CSVs/configs, figures, and the 3-4 page technical report. The five-person video must include all members, be uploaded to YouTube, and be linked on Brightspace separately. E supplies data analysis; A writes and integrates the final report. The integrated report and presentation drafts remain private until selected for final publication. See [implementation and contribution status](docs/development.md).
+The package must include code, this HOWTO, README, inputs, scripts, result CSVs/configs, figures, and the 3-4 page technical report. The published report is available as [PDF](reports/technical_report.pdf) and [Word](reports/technical_report.docx). E supplies data analysis; A authors and integrates the report. Working drafts and video/presentation scripts remain private. The five-person video must include all members, be uploaded to YouTube, and be linked on Brightspace separately. Report publication does not establish that the final ZIP or video submission is complete. See [implementation and contribution status](docs/development.md).
