@@ -24,14 +24,16 @@ Current entry points accept input files, cache capacity, hit latency, and policy
 | A | Shared simulator, integration, revised metrics and evaluation publication; sole GitHub maintainer and final report author |
 | B | Merged PR #1: FIFO/LRU review, reference comparison, and five tests |
 | C | Merged PRs #2–#4: LFU/metric tests, historical configurations, and the provided-trace LFU replay/analysis evidence |
-| D | Drive delivery: Custom design/prototype, clarified score timing, scenarios, and preliminary experiments; recorded segment retained |
-| E | Drive delivery: data analysis covering workloads, capacity effects, policy trade-offs, and clients; source material for A's report |
+| D | Drive delivery: [Custom design/prototype](d_la_gdsf_design.md), clarified score timing, scenarios, and preliminary experiments; December 1 file check matches the published design; recorded segment retained |
+| E | Drive delivery: published [six-page experimental analysis](../reports/analysis/e_experimental_analysis.pdf), covering workloads, capacity effects, policy trade-offs, and clients; [reading notes](../reports/analysis/README.md) record remaining wording issues; source material for A's report |
 
 B/C contribute through pull requests. D/E contribute through Google Drive, and A manually integrates their material. [Contribution instructions](contributing.md) describe the workflow.
 
 ## Report and presentation boundary
 
 E supplies data analysis; **A authors and assembles the final 3–4 page technical report** using the accepted code, results, and contributor explanations. The four-page report is published as [PDF](../reports/technical_report.pdf) and [Word](../reports/technical_report.docx), with [version and reproduction notes](../reports/README.md). Working drafts remain in the maintainer's private project folder. The [evaluation findings](../evaluation/findings.md) remain supporting analysis.
+
+E's original `Capstone Technical Report.pdf` is classified and published as `reports/analysis/e_experimental_analysis.pdf`. It is a six-page analysis contribution, distinct from the final four-page report. The December 1 publication preserves its November 28 reviewed contents and adds integration notes; it does not replace the final report or assert a new experiment run.
 
 D's completed presentation segment is retained. Video scripts and presentation drafts remain private. The repository's [video page](../video/README.md) documents assignment requirements and verified publication status; it does not assert that a combined video or Brightspace submission has been completed.
 

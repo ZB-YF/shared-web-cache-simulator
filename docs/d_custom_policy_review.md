@@ -63,3 +63,9 @@ All five embedded Python scripts match the already checked delivery. The H_cand/
 The original supplement also preserves previously noted draft details: the 59 MiB size wording, prototype sorting complexity, scenario-count and aging claims, and some inherited section references. Its code examples use an external prototype input directory and are not the repository's run instructions. Use the [maintained specification](custom_policy.md), [edited report section](../reports/custom_policy_design.md), and [usage guide](usage.md) for corrected/current material.
 
 C's original-config and replay-evidence follow-up has now merged in [PR #3](https://github.com/ZB-YF/shared-web-cache-simulator/pull/3); that earlier handoff gap is closed. The final team report, E's final experiment/figure selection, video, and package acceptance remain separate work.
+
+## December 1 document check
+
+The available private `LA-GDSF Design.md` was compared byte for byte with [the published original](d_la_gdsf_design.md). Both are 25528 bytes with SHA256 `ec7ff6078cce18c05880ba23b698a3815933e2f0b61f311dd0eb919dabca282e`, matching the November 24 supplement receipt. The accessible file therefore introduces no new design revision or algorithm change.
+
+The original remains D's design/prototype contribution, including clearly labeled synthetic pilot results. Use [the maintained specification](custom_policy.md) for current integrated rules and [evaluation/](../evaluation/) for the required instructor-workload measurements. The final four-page [team report](../reports/technical_report.pdf) is now published. E's separate [experimental analysis](../reports/analysis/e_experimental_analysis.pdf) and [reading notes](../reports/analysis/README.md) are also published; final submission packaging and the combined video remain separate steps. This document check did not rerun the historical tests recorded above.

@@ -16,6 +16,8 @@ Terminal examples assume the project root unless an absolute path is shown. Publ
 | C's original configs and replay record, merged PR #3 | [C run evidence](c_run_evidence_20261123.md) |
 | C's 18 LFU provided-trace runs, merged PR #4 | [LFU analysis and reproducible comparison](c_lfu_provided_20261125.md) |
 | D's original consolidated source and its interpretation | [Original design](d_la_gdsf_design.md), [review](d_custom_policy_review.md) |
+| E's six-page experimental analysis and its interpretation | [Original analysis](../reports/analysis/e_experimental_analysis.pdf), [reading notes](../reports/analysis/README.md) |
+| Final four-page team report integrated by A | [PDF](../reports/technical_report.pdf), [editable Word](../reports/technical_report.docx) |
 | Test coverage and release acceptance | [Test plan](test_plan.md), [validation evidence](validation.md) |
 | Program test report and supporting result observations | [Test report](../evaluation/test_report.md), [run notes](../evaluation/findings.md) |
 | Technical status and contribution areas | [Development status](development.md) |

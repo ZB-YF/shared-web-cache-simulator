@@ -8,7 +8,8 @@ A university course project that replays local HTTP request traces through one s
 
 | Open | Contents |
 |---|---|
-| [Technical report](reports/technical_report.pdf) | Four-page integrated report; [editable Word copy](reports/technical_report.docx) and [version notes](reports/README.md) |
+| [Final team report](reports/technical_report.pdf) | Four-page report integrated by A; [editable Word copy](reports/technical_report.docx) and [version notes](reports/README.md) |
+| [E's experimental analysis](reports/analysis/e_experimental_analysis.pdf) | Six-page contributor analysis; [scope and reading notes](reports/analysis/README.md) distinguish it from the final report |
 | [Global results](evaluation/runs.csv) | All 72 workload/capacity/policy combinations and performance metrics |
 | [Client results](evaluation/per_client.csv) | 432 client rows; use mixed and 5242880 bytes for the required client comparison |
 | [Figures](evaluation/figures/) | Workload characteristics, policy comparisons, capacity effects, and mixed-client performance |
@@ -61,6 +62,8 @@ data/reference/               Resources, reference trace, and expected CSVs
 data/workloads/provided/       Three instructor evaluation traces
 tests/                        CLI, policy, metric, input, and experiment checks
 reports/                      Published technical report, report figures, and design material
+  technical_report.pdf        Final four-page team report; editable .docx alongside
+  analysis/                   E's original experimental analysis and reading notes
 docs/                         Requirements, interfaces, validation, and contributions
 results/reference/            Preserved 100 KiB reference outputs
 supplementary/synthetic/      Extra ten-seed experiments, figures, and findings
@@ -80,8 +83,8 @@ Published checks record **48 passing tests**. FIFO/LRU/LFU match all ten supplie
 | A | Shared simulator, integration, revised metrics and experiment pipeline; authors and assembles the final 3–4 page report |
 | B | FIFO/LRU review, reference comparison, and five focused tests in merged [PR #1](https://github.com/ZB-YF/shared-web-cache-simulator/pull/1) |
 | C | LFU/metrics tests, reviews, and reproducible experiment evidence in merged [PR #2](https://github.com/ZB-YF/shared-web-cache-simulator/pull/2), [#3](https://github.com/ZB-YF/shared-web-cache-simulator/pull/3), and [#4](https://github.com/ZB-YF/shared-web-cache-simulator/pull/4) |
-| D | LA-GDSF design, prototype, scenarios, and preliminary experiments; existing recorded presentation segment retained |
-| E | Delivered workload, capacity, and client data analysis as source material for A's final report |
+| D | [LA-GDSF design](docs/d_la_gdsf_design.md), prototype, scenarios, and preliminary experiments; existing recorded presentation segment retained |
+| E | [Experimental analysis](reports/analysis/e_experimental_analysis.pdf) of workload, capacity, and clients, with [integration notes](reports/analysis/README.md); source material for A's final report |
 
 **A is the sole GitHub maintainer. B/C submit through pull requests; D/E submit through Google Drive.** A reviews, integrates, tests, merges, and publishes. See [contributing](docs/contributing.md). A's integrated [technical report](reports/technical_report.pdf) is published; E supplies data analysis. Working drafts and video/presentation scripts remain private. [Report materials](reports/README.md) distinguish the final report from contributor sources and supporting test evidence.
 
