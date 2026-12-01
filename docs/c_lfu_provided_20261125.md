@@ -52,8 +52,8 @@ that capacity. Utilization alone is not a performance ranking.
 
 At 5 MiB, LFU has more request hits and lower mean response time than FIFO
 and LRU on all three traces; Custom does better on those two measures.
-However, on Mixed, LFU has 277 more hits than FIFO while sending 22,790,144
-more bytes to the origin server. Request-hit ratio and byte savings therefore
+However, on Mixed, LFU has 277 more hits than FIFO while requiring 22,790,144
+more bytes from the origin server. Request-hit ratio and byte savings therefore
 support different comparisons. These statements describe only the supplied
 fixed traces and selected capacities.
 
