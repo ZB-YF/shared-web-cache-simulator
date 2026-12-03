@@ -2,6 +2,8 @@
 
 A university course project that replays local HTTP request traces through one shared cache. It compares FIFO, LRU, LFU, and LA-GDSF, a custom latency-aware policy, without making network requests.
 
+The [December 3 submission check](evaluation/submission_check.md) records a fresh clean-export test, full experiment reproduction, figure generation, and report/package checks. The team presentation is recorded; YouTube upload and Brightspace submission remain external steps.
+
 ## Main evaluation — 72 experiments
 
 **[Open the required evaluation](evaluation/)**: three instructor-provided workloads × six cache capacities × four policies. Results, workload characterization, figures, and test evidence are together in this top-level directory.
@@ -45,6 +47,12 @@ python3 -m experiments.plot_provided --results-dir results/my_provided_matrix --
 
 Matplotlib is needed only to regenerate plots. Existing CSVs and PNG/SVG figures can be inspected without installing it. Output directories must be new or empty; published evidence is preserved.
 
+## Implementation and design
+
+The loader validates inputs and orders requests by timestamp. One shared cache stores resources in a dictionary keyed by full URL, with a separate occupied-byte counter. All policies use the same request-processing loop and replacement interface. Immutable per-request records feed global/client statistics and CSV/JSON export, keeping the measurements consistent across policies.
+
+FIFO preserves insertion order on hits; LRU uses last-access steps; LFU counts hits since insertion and breaks frequency ties by LRU. LA-GDSF combines lifetime frequency, latency savings per KiB, inflation, and an admission filter to target mean response time. Its traffic and client trade-offs are documented in the [Custom specification](docs/custom_policy.md) and [final report](reports/technical_report.pdf). Python runs the project directly, so no compilation is required; [HOWTO](HOWTO.md) covers setup and all inputs and parameters.
+
 ## Repository structure
 
 ```text
@@ -76,13 +84,13 @@ The layout promotes the required evaluation without changing simulation algorith
 
 ## Validation and contributions
 
-Published checks record **48 passing tests**. FIFO/LRU/LFU match all ten supplied fields for all 15 reference requests. Independent accounting verifies 72 experiment cells, 432 client rows, and 216000 request events. See the [test report](evaluation/test_report.md) and [validation details](docs/validation.md) for the scope of each check.
+A fresh [December 3 clean-export check](evaluation/submission_check.md) passed **48 tests**. FIFO/LRU/LFU match all ten supplied fields for all 15 reference requests. Independent accounting verifies 72 experiment cells, 432 client rows, and 216000 request events. Newly reproduced global, client, and characterization CSVs match the published files byte for byte. See the [historical test report](evaluation/test_report.md) and [validation details](docs/validation.md) for the scope of earlier checks.
 
 | Member | Contribution |
 |---|---|
 | A | Shared simulator, integration, revised metrics and experiment pipeline; authors and assembles the final 3–4 page report |
 | B | FIFO/LRU review, reference comparison, and five focused tests in merged [PR #1](https://github.com/ZB-YF/shared-web-cache-simulator/pull/1) |
-| C | LFU/metrics tests, reviews, and reproducible experiment evidence in merged [PR #2](https://github.com/ZB-YF/shared-web-cache-simulator/pull/2), [#3](https://github.com/ZB-YF/shared-web-cache-simulator/pull/3), and [#4](https://github.com/ZB-YF/shared-web-cache-simulator/pull/4) |
+| C | LFU/metrics tests, reviews, and reproducible experiment evidence in merged [PR #2](https://github.com/ZB-YF/shared-web-cache-simulator/pull/2), [#3](https://github.com/ZB-YF/shared-web-cache-simulator/pull/3), and [#4](https://github.com/ZB-YF/shared-web-cache-simulator/pull/4); wording correction in [#5](https://github.com/ZB-YF/shared-web-cache-simulator/pull/5) |
 | D | [LA-GDSF design](docs/d_la_gdsf_design.md), prototype, scenarios, and preliminary experiments; existing recorded presentation segment retained |
 | E | [Experimental analysis](reports/analysis/e_experimental_analysis.pdf) of workload, capacity, and clients, with [integration notes](reports/analysis/README.md); source material for A's final report |
 

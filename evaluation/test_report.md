@@ -2,6 +2,8 @@
 
 Checked on November 25, 2026. This report records maintainer verification of the simulator and its exported results. It is supporting evidence for the team; it does not replace contributor explanations, E's data analysis, A's integrated four-page report, or presentation contributions.
 
+The separate [December 3 submission check](submission_check.md) records a fresh 48-test run, full matrix reproduction and figure generation from a clean GitHub export. The November 25 checks below retain their original date and scope.
+
 ## Recorded checks
 
 | Check | Scope | Outcome |

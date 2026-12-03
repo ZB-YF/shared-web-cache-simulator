@@ -1,0 +1,319 @@
+{
+  "review_date_shanghai": "2026-12-03",
+  "status": "PASS_FOR_PROJECT_PACKAGE",
+  "audited_program_commit": "2e3824cc47fbd7dd0e34aec2dbe3f4699d526424",
+  "method": "Clean Git archive extraction; actual tests, CLI runs, matrix execution, independent accounting and figure regeneration",
+  "runtime": {
+    "python": "Python 3.14.2",
+    "matplotlib": "3.11.2"
+  },
+  "unit_tests_passed": 48,
+  "reference_validation": {
+    "policies": [
+      "FIFO",
+      "LRU",
+      "LFU"
+    ],
+    "requests_per_policy": 15,
+    "fields_per_request": 10,
+    "status": "PASS"
+  },
+  "formal_evaluation": {
+    "matrix_cells": 72,
+    "per_client_rows": 432,
+    "request_events_checked": 216000,
+    "metric_values_checked": 6552
+  },
+  "reproduced_files_match_published_byte_for_byte": {
+    "runs.csv": true,
+    "per_client.csv": true,
+    "characterization/summary.csv": true,
+    "characterization/resource_popularity.csv": true,
+    "characterization/top_five.csv": true,
+    "characterization/oversized_requests.csv": true
+  },
+  "reproduced_csv_sha256": {
+    "runs.csv": "61bf24fc6170f6068ca608446ad06153b18009bda5976dc46e01a6ab707729aa",
+    "per_client.csv": "5b360e610f918ae741c4e7bf2a8b0d5c7c37622fec5aa15c64d19fd764191a8b",
+    "characterization/summary.csv": "3291a753a79cee1ce58a64335ce636267181143bc93bc66b69a3a59ab8d0f70c",
+    "characterization/resource_popularity.csv": "5663df90040705a7e3e5c239d68c2dd052822880bf7dec56cd724ab5c9454e29",
+    "characterization/top_five.csv": "9fed7c44a98b0fd0ba62531151cd08bf98281a425d415dd65e9700f24e49a385",
+    "characterization/oversized_requests.csv": "082e041406a902511983763306a2edb59ef57f5159ccfde027d4700fc275cced"
+  },
+  "hypotheses_match_except_generation_timestamp": true,
+  "fresh_matrix_strict_source_verification": {
+    "status": "PASS",
+    "source_snapshot_matches": true,
+    "source_file_count": 34
+  },
+  "historical_matrix_verification": {
+    "status": "PASS",
+    "original_sources_match": 33,
+    "source_changes": {
+      "docs/c_lfu_provided_20261125/compare_replay.py": {
+        "current_sha256": "a5db02eb2f94ccd8adbbf65bedef131a083389c903615cb1affb9e6f5d80495f",
+        "recorded_sha256": null
+      }
+    }
+  },
+  "audited_python_source_sha256": {
+    "cache_simulator/__init__.py": "7e8c2e44d222913fad9fc2c31e0e635e7a80d39a7f08e6a243b9d2f8d328ca6e",
+    "cache_simulator/cache.py": "ea85cb6012cc2a3a97876943383106e85a6461b16dcd5ffe09062e0c651f0f78",
+    "cache_simulator/cli.py": "0a02453d8ed1eee3e5fb9798c06f7d457588670c65e21d8e868e30605bfc1c1d",
+    "cache_simulator/data_loader.py": "f39b96e12db3a4e09a09eb56937ae2dd5f3dd0bf486cb6c461bf0b13a7e8d228",
+    "cache_simulator/metrics.py": "5b23158cf7f716e5f31e0c3b0a79cfb56342cc40092dfec12eabffdd9a7dd684",
+    "cache_simulator/models.py": "66a4efc6476eff10b3d29061ea7e4dc4999f4fdd2a03d77b2be56818bc6b55fd",
+    "cache_simulator/output_writer.py": "0970fd1fa44cdde1dd8fba59a80561ac726d257ea6974b2709768eb533ccf474",
+    "cache_simulator/policies/__init__.py": "42e313b572805231c80901ff5eae62bdc7802b3846940d8a9ca71caa7843eaf0",
+    "cache_simulator/policies/base.py": "5aeda58163e7a5d6e9ed3e2a360ea8bf4a8ffe13b1c81ff12d32454c536eca2c",
+    "cache_simulator/policies/custom.py": "37b4fe8c8e15e59058c106dd89bfbe98bb4c4bcaa0835452188ba100a3d3f171",
+    "cache_simulator/policies/fifo.py": "d87e120d58a66b9f18862a774b52d8b9e9ec6e8524ac84859c8f3e7f9a75171e",
+    "cache_simulator/policies/lfu.py": "7c2bf85a7d21739c418f1523ebea6c149b9fecac31d3f97d04163c32a7f0def9",
+    "cache_simulator/policies/lru.py": "bebb05cc36b4a18244c7a37c65332629881fbcfd0be6b541441978b9f218daa6",
+    "cache_simulator/runner.py": "74e5c5eef63a208e684f56ab5fe869498d52f9d7df77a98e89098855abaab60a",
+    "cache_simulator/simulator.py": "b3104244bc70d8cdc1993783ce8af04aa20d279d73a24d7c835bfe621438e0a6",
+    "docs/c_lfu_provided_20261125/compare_replay.py": "a5db02eb2f94ccd8adbbf65bedef131a083389c903615cb1affb9e6f5d80495f",
+    "experiments/__init__.py": "611e958be1e671a5cce79744c2a13ad95f5dd0ee31c9f14d3f6ba6ae6058bdd5",
+    "experiments/plot.py": "749792a45f3a273697db82fea4f1f09b80979fcd6c32ee50fc572ed8c5d75594",
+    "experiments/plot_provided.py": "c8b69999621636a0ce7a5b5d80808ffdd2ddbf1f18b379ae45cd7da3685787aa",
+    "experiments/provided.py": "135d6b9dd974030a606e9da98590295584d049db0c387e51f5ef7165d4032cd8",
+    "experiments/run.py": "0efbad6417bfdee92cb2452ff6872e2e158e6d2482693ca1e0a54bd08bd9edae",
+    "experiments/scenarios.py": "63d5a0b926d6426b2718ee2a15a9e2b7c8027cb5262d4f0be71fe1d88e59cd4a",
+    "experiments/validate_reference.py": "b48c40c17befe37611e97ce8b3720c3f66bbbcee75ffae21002085e7ebaf7c57",
+    "experiments/verify_provided.py": "23d4c37dc2d8a7513707beae165b4b929c9a5f6b6b05d2bf678e23d354783bfa",
+    "experiments/workloads.py": "ddc63acac6c4250063bdf1cef5eb01fb3f816794d85d49986b031f9526572c6f",
+    "main.py": "613a023b1e30a681589678a5fac8a543c227a008c9ade6ce31855ea32c1e70b1",
+    "tests/test_cli.py": "90e53d252441d95b7a37cbf53cd9b6f7c1a451ebd8881cf4ac492b08475c8a33",
+    "tests/test_data_loader.py": "e2f3dfb2ed5d84f5ac663bd36d62f40c3f95449ff995dc86c0fff27e6c6a0cd2",
+    "tests/test_fifo_lru.py": "e295d27c80999dcae8dc585f5962fceca87b58b2e33e0793f6df704eab1e4d7e",
+    "tests/test_lfu_metrics.py": "554a34077720bb2363fa26c27bb41e952d9b6809e5ae549f53b4f4d41a81c942",
+    "tests/test_provided_experiments.py": "8c75f9bfc38d548f937cc426cdacc496d3d1f35b338f17c8a8f97c6854065a51",
+    "tests/test_required_metrics.py": "63589ba0cdd698208592f97e53e84d5e5e4de9678d8e44cf9c7942668eb392cc",
+    "tests/test_simulation.py": "546f141694ec8063f6f8433dfb781532d2ed46af734eab890f8bec858c45d2a5",
+    "tests/test_verify_provided.py": "00d02d7e25ca7ac78eaa8f5bc3076f1b0cbb4424590e1126310166d4bab752bd"
+  },
+  "input_sha256": {
+    "resources.csv": "b2117bca54a566a999cd21333bb34a3dc25e0d0f371cf9aad8bfb7c63d1869e7",
+    "mixed": "8f8a34f1129cd147cd6467ec5467bb626d9e82d76d8803d97b9707ba0c7a41f8",
+    "repetitive": "6f091f07b83781afdf8fb908c65437c522cd9be96ab414a827f51f55429b0dca",
+    "sequential": "7486650b74bc47d98dee38226d464c670181806c8b35e98abcc940cf3d18915c"
+  },
+  "single_run_output_files": [
+    "config.json",
+    "per_client.csv",
+    "requests.csv",
+    "summary.json"
+  ],
+  "formal_figure_pairs_generated": 6,
+  "report": {
+    "path": "reports/technical_report.pdf",
+    "pages": 4,
+    "sha256": "a8aed66b0ab5dd833a6cbe30ec13ee116cf3ee211017b5f7dc7a311d5c1a7414",
+    "all_pages_visually_reviewed": true,
+    "required_topics": [
+      "Custom policy",
+      "experimental methodology",
+      "findings",
+      "conclusions"
+    ]
+  },
+  "entry_point_local_link_check": {
+    "links_checked": 119,
+    "broken_links": [],
+    "source": "Audited GitHub snapshot entry documents"
+  },
+  "clean_audit_export": {
+    "files": 196,
+    "bytes": 4328855,
+    "sha256": "808c1fcb22a1ec9649c9d4f1448d57766e5a2eeb7263511110ed8e0dda0fe1eb",
+    "scope": "Baseline source archive before this documentation-only update"
+  },
+  "video": {
+    "recording_status": "Recorded, per maintainer statement on December 3",
+    "youtube_url": null,
+    "content_and_duration_independently_reviewed": false,
+    "required_minutes_for_five_members": 10
+  },
+  "external_submission": {
+    "platform": "Brightspace",
+    "deadline_shanghai": "2026-12-04 17:59",
+    "submitted_by_agent": false,
+    "pending": [
+      "Upload recorded presentation to YouTube and verify playback",
+      "Submit project ZIP and YouTube link through Brightspace"
+    ]
+  },
+  "source_data_and_report_changed": false,
+  "command_path_placeholders": {
+    "<PROJECT_ROOT>": "Extracted project directory",
+    "<AUDIT_ROOT>": "External maintainer audit folder"
+  },
+  "commands": [
+    {
+      "name": "unit_tests",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "started_at_utc": "2026-12-03T02:42:17.138013+00:00",
+      "elapsed_seconds": 1.047,
+      "exit_code": 0,
+      "log": "submission_check.log",
+      "captured_output_sha256": "e486bd6a57c4ee4df3f773d19a1e15904cdb1fe776747497eba8d7886c4a3009",
+      "log_section": "unit_tests"
+    },
+    {
+      "name": "python_version",
+      "command": [
+        "python3",
+        "--version"
+      ],
+      "started_at_utc": "2026-12-03T02:42:17.138036+00:00",
+      "elapsed_seconds": 0.015,
+      "exit_code": 0,
+      "log": "submission_check.log",
+      "captured_output_sha256": "154ebd4b103b23b709d31a51461b80e35b5bd7da5e24dd86d6616727a32aa244",
+      "log_section": "python_version"
+    },
+    {
+      "name": "input_validation",
+      "command": [
+        "python3",
+        "main.py",
+        "--validate-only"
+      ],
+      "started_at_utc": "2026-12-03T02:42:17.153084+00:00",
+      "elapsed_seconds": 0.08,
+      "exit_code": 0,
+      "log": "submission_check.log",
+      "captured_output_sha256": "e4bc94b68fa0bfd0e9cb4d5b778a997aaa570f0113463ef71d48a8cd80d3e95f",
+      "log_section": "input_validation"
+    },
+    {
+      "name": "reference_validation",
+      "command": [
+        "python3",
+        "-m",
+        "experiments.validate_reference"
+      ],
+      "started_at_utc": "2026-12-03T02:42:17.233140+00:00",
+      "elapsed_seconds": 0.092,
+      "exit_code": 0,
+      "log": "submission_check.log",
+      "captured_output_sha256": "3eeacd70a4e640cb76a9e8668f4752813ad57729bf8c9d462c75d84738ef3c33",
+      "log_section": "reference_validation"
+    },
+    {
+      "name": "custom_mixed_cli",
+      "command": [
+        "python3",
+        "main.py",
+        "--requests",
+        "data/workloads/provided/requests_mixed.csv",
+        "--policy",
+        "CUSTOM",
+        "--capacity",
+        "5242880",
+        "--output-dir",
+        "results/submission_cli"
+      ],
+      "started_at_utc": "2026-12-03T02:42:17.324877+00:00",
+      "elapsed_seconds": 0.183,
+      "exit_code": 0,
+      "log": "submission_check.log",
+      "captured_output_sha256": "84de487857f4a0846cb8edd6e6640f33ccc23f43578b9cc1b360bb8af7c7e634",
+      "log_section": "custom_mixed_cli"
+    },
+    {
+      "name": "outside_directory_cli",
+      "command": [
+        "python3",
+        "<PROJECT_ROOT>/main.py",
+        "--output-dir",
+        "<AUDIT_ROOT>/outside_directory_reference"
+      ],
+      "started_at_utc": "2026-12-03T02:42:17.507752+00:00",
+      "elapsed_seconds": 0.113,
+      "exit_code": 0,
+      "log": "submission_check.log",
+      "captured_output_sha256": "72e68e578562bb85725a3f48eba8fcbe96d955296767982aea28e58bf3aa3812",
+      "log_section": "outside_directory_cli"
+    },
+    {
+      "name": "fresh_matrix",
+      "command": [
+        "python3",
+        "-m",
+        "experiments.provided",
+        "--output-dir",
+        "results/submission_matrix"
+      ],
+      "started_at_utc": "2026-12-03T02:42:17.138055+00:00",
+      "elapsed_seconds": 1.166,
+      "exit_code": 0,
+      "log": "submission_check.log",
+      "captured_output_sha256": "916b71e6506113f11aaf0ed672757d40473a8ec35784da5d6ee678de447dcd7f",
+      "log_section": "fresh_matrix"
+    },
+    {
+      "name": "fresh_matrix_audit",
+      "command": [
+        "python3",
+        "-m",
+        "experiments.verify_provided",
+        "--results-dir",
+        "results/submission_matrix",
+        "--output",
+        "<AUDIT_ROOT>/fresh_matrix_audit.json"
+      ],
+      "started_at_utc": "2026-12-03T02:42:18.304478+00:00",
+      "elapsed_seconds": 1.294,
+      "exit_code": 0,
+      "log": "submission_check.log",
+      "captured_output_sha256": "023ef23d5179d2d27949082f2f299b817d52ca80457e468b3620153e4135cb74",
+      "log_section": "fresh_matrix_audit"
+    },
+    {
+      "name": "published_matrix_audit",
+      "command": [
+        "python3",
+        "-m",
+        "experiments.verify_provided",
+        "--results-dir",
+        "evaluation",
+        "--allow-source-drift",
+        "--output",
+        "<AUDIT_ROOT>/published_matrix_audit.json"
+      ],
+      "started_at_utc": "2026-12-03T02:42:17.138057+00:00",
+      "elapsed_seconds": 1.52,
+      "exit_code": 0,
+      "log": "submission_check.log",
+      "captured_output_sha256": "e398d1d4fc8f3ae41ce59596c9a624d780fb45902a9e6c7c82ee77d45e3a1a19",
+      "log_section": "published_matrix_audit"
+    },
+    {
+      "name": "fresh_figures",
+      "command": [
+        "python3",
+        "-m",
+        "experiments.plot_provided",
+        "--results-dir",
+        "results/submission_matrix",
+        "--output-dir",
+        "results/submission_figures"
+      ],
+      "started_at_utc": "2026-12-03T02:43:22.418738+00:00",
+      "elapsed_seconds": 19.825,
+      "exit_code": 0,
+      "log": "submission_check.log",
+      "captured_output_sha256": "a503fd4adefef3b6ca4c9bbf7723919199c7636b35139b45402808cccbb7cb88",
+      "log_section": "fresh_figures"
+    }
+  ]
+}

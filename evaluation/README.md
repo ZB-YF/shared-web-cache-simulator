@@ -13,6 +13,7 @@
 | [characterization/](characterization/) | Workload summaries, popularity distributions, top five resources, oversized counts and preliminary hypotheses |
 | [config.json](config.json) | Original execution metadata, exact parameters and input/source hashes |
 | [test_report.md](test_report.md) | Reference comparison, automated tests and independent metric checks |
+| [submission_check.md](submission_check.md) | December 3 clean-export tests, byte-identical CSV reproduction, figures, report and packaging checks |
 | [validation/](validation/) | Verification of the relocated snapshot against the current checkout |
 
 CSV ratios are fractions from 0 to 1; charts show percentages. Traffic is bytes, capacity is bytes, and latency is milliseconds.

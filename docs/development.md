@@ -35,6 +35,6 @@ E supplies data analysis; **A authors and assembles the final 3–4 page technic
 
 E's original `Capstone Technical Report.pdf` is classified and published as `reports/analysis/e_experimental_analysis.pdf`. It is a six-page analysis contribution, distinct from the final four-page report. The December 1 publication preserves its November 28 reviewed contents and adds integration notes; it does not replace the final report or assert a new experiment run.
 
-D's completed presentation segment is retained. Video scripts and presentation drafts remain private. The repository's [video page](../video/README.md) documents assignment requirements and verified publication status; it does not assert that a combined video or Brightspace submission has been completed.
+The maintainer confirmed on December 3 that the team presentation has been recorded and is ready for YouTube upload. D's completed segment is retained. Video scripts and presentation drafts remain private. The [video page](../video/README.md) records the pending uploaded link, and the [submission check](../evaluation/submission_check.md) separates package verification from YouTube and Brightspace publication.
 
 Final submission must contain a reproducible ZIP with source, instructions, inputs, experiment scripts, CSVs/configs, figures, and the integrated report. A separately submitted YouTube link must point to the all-member presentation. See [requirements](requirements.md) for the official criteria.

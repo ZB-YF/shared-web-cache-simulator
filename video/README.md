@@ -10,6 +10,6 @@ Upload the combined presentation to YouTube; Unlisted visibility is allowed. Ver
 
 ## Recorded status
 
-D's segment has been recorded and is retained for assembly. A coordinates the combined presentation. No completed combined video or verified uploaded link is published in this repository.
+On December 3, 2026, the maintainer confirmed that the team presentation has been recorded and is ready for YouTube upload. A coordinates publication. No verified YouTube link is recorded in this repository yet. The [submission check](../evaluation/submission_check.md) distinguishes the verified project package from the remaining video upload and Brightspace submission.
 
 Video scripts and presentation drafts remain private. B/C submit repository contributions through PRs; D/E deliver materials through Google Drive. E supplies data analysis, while A authors the final integrated report. See [contributions](../docs/contributing.md) for the delivery workflow.

@@ -1,5 +1,7 @@
 # Verification after relocation
 
+For the later clean-export submission audit, see the [December 3 check](../submission_check.md), [machine-readable evidence](submission_check.json), and [captured command output](submission_check.log). The relocation evidence below remains unchanged.
+
 The required CSVs and figures were moved without rerunning or editing the published results.
 
 | Evidence | Scope |
