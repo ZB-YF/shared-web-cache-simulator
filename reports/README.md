@@ -5,10 +5,10 @@
 | Document | Author or integrator | Purpose |
 |---|---|---|
 | [technical_report.pdf](technical_report.pdf) / [Word](technical_report.docx) | A integrates the team's contributions | Final four-page team report for submission |
-| [analysis/e_experimental_analysis.pdf](analysis/e_experimental_analysis.pdf) | E | Six-page experimental analysis; read with the [integration notes](analysis/README.md) |
+| [analysis/Capstone Analysis.pdf](<analysis/Capstone Analysis.pdf>) | E | Six-page experimental analysis; read with the [integration notes](analysis/README.md) |
 | [d_la_gdsf_design.md](../docs/d_la_gdsf_design.md) | D | Original algorithm-design and prototype package; its pilot results are supplementary |
 
-E's PDF was originally named `Capstone Technical Report.pdf`. Its repository filename now identifies it as experimental analysis, while `technical_report.pdf` remains the stable final-report path. The PDF's original contents and title are preserved. The December 1 check found the available D document identical to the version already in the repository and E's PDF identical to the November 28 reviewed version.
+E's updated document is published under her chosen name, `Capstone Analysis.pdf`, including its revised internal title. It remains a six-page supporting analysis, while `technical_report.pdf` is the final four-page team report. The previous November 28 version is retained in [the analysis archive](analysis/archive/e_experimental_analysis.pdf). See [analysis version notes](analysis/README.md) for the December 3 changes. D's December 1 check remains a historical byte-for-byte comparison with the previously published design.
 
 The report's print figures are available as [capacity latency PNG](figures/technical_report/capacity_latency.png) / [SVG](figures/technical_report/capacity_latency.svg) and [workload popularity PNG](figures/technical_report/workload_popularity.png) / [SVG](figures/technical_report/workload_popularity.svg). They present the existing results; the original evaluation figures remain under [evaluation/figures/](../evaluation/figures/).
 
@@ -42,7 +42,7 @@ The report must explain the observed behavior and cover all five assignment ques
 | [Simulator architecture](simulator_architecture.md) | A's architecture and data-structure explanation |
 | [Custom policy design](custom_policy_design.md) | Edited report section based on D's accepted design |
 | [Original LA-GDSF delivery](../docs/d_la_gdsf_design.md) | Preserved D document, with a separate [review](../docs/d_custom_policy_review.md) |
-| [E's experimental analysis](analysis/e_experimental_analysis.pdf) and [reading notes](analysis/README.md) | Original six-page interpretation of workload, policy, capacity, and client results |
+| [E's experimental analysis](<analysis/Capstone Analysis.pdf>) and [reading notes](analysis/README.md) | Original six-page interpretation of workload, policy, capacity, and client results |
 | [B's FIFO/LRU review](../docs/b_fifo_lru_review.md) | Accepted baseline-policy validation |
 | [C's LFU review](../docs/c_lfu_reference_review.md) and [provided-trace evidence](../docs/c_lfu_provided_20261125.md) | Accepted tests, metric checks, and independent replay evidence |
 

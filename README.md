@@ -11,7 +11,7 @@ The [December 3 submission check](evaluation/submission_check.md) records a fres
 | Open | Contents |
 |---|---|
 | [Final team report](reports/technical_report.pdf) | Four-page report integrated by A; [editable Word copy](reports/technical_report.docx) and [version notes](reports/README.md) |
-| [E's experimental analysis](reports/analysis/e_experimental_analysis.pdf) | Six-page contributor analysis; [scope and reading notes](reports/analysis/README.md) distinguish it from the final report |
+| [E's Capstone Analysis](<reports/analysis/Capstone Analysis.pdf>) | Six-page contributor analysis; [scope and reading notes](reports/analysis/README.md) distinguish it from the final report |
 | [Global results](evaluation/runs.csv) | All 72 workload/capacity/policy combinations and performance metrics |
 | [Client results](evaluation/per_client.csv) | 432 client rows; use mixed and 5242880 bytes for the required client comparison |
 | [Figures](evaluation/figures/) | Workload characteristics, policy comparisons, capacity effects, and mixed-client performance |
@@ -92,7 +92,7 @@ A fresh [December 3 clean-export check](evaluation/submission_check.md) passed *
 | B | FIFO/LRU review, reference comparison, and five focused tests in merged [PR #1](https://github.com/ZB-YF/shared-web-cache-simulator/pull/1) |
 | C | LFU/metrics tests, reviews, and reproducible experiment evidence in merged [PR #2](https://github.com/ZB-YF/shared-web-cache-simulator/pull/2), [#3](https://github.com/ZB-YF/shared-web-cache-simulator/pull/3), and [#4](https://github.com/ZB-YF/shared-web-cache-simulator/pull/4); wording correction in [#5](https://github.com/ZB-YF/shared-web-cache-simulator/pull/5) |
 | D | [LA-GDSF design](docs/d_la_gdsf_design.md), prototype, scenarios, and preliminary experiments; existing recorded presentation segment retained |
-| E | [Experimental analysis](reports/analysis/e_experimental_analysis.pdf) of workload, capacity, and clients, with [integration notes](reports/analysis/README.md); source material for A's final report |
+| E | [Capstone Analysis](<reports/analysis/Capstone Analysis.pdf>) of workload, capacity, and clients, with [integration notes](reports/analysis/README.md); source material for A's final report |
 
 **A is the sole GitHub maintainer. B/C submit through pull requests; D/E submit through Google Drive.** A reviews, integrates, tests, merges, and publishes. See [contributing](docs/contributing.md). A's integrated [technical report](reports/technical_report.pdf) is published; E supplies data analysis. Working drafts and video/presentation scripts remain private. [Report materials](reports/README.md) distinguish the final report from contributor sources and supporting test evidence.
 

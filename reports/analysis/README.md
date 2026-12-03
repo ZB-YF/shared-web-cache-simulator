@@ -1,41 +1,44 @@
-# E's experimental analysis
+# E's Capstone Analysis
 
-[e_experimental_analysis.pdf](e_experimental_analysis.pdf) is E's six-page contribution, originally delivered as `Capstone Technical Report.pdf`. It primarily interprets experimental graphs and results, with additional policy, data-structure, and methodology notes. It is supporting analysis for the [four-page final team report](../technical_report.pdf), which A authors and integrates.
+[Capstone Analysis.pdf](<Capstone Analysis.pdf>) is E's updated six-page contribution, received for synchronization on December 3, 2026. The filename and internal title follow E's chosen name. It primarily interprets experimental graphs and performance results, with policy, data-structure, and methodology notes. The received PDF is preserved byte for byte.
 
-The filename identifies the document's contribution and purpose. The received PDF, including its original internal title, is preserved byte for byte. Its content matches the version reviewed on November 28, 2026; the December 1 check classifies and publishes that available version rather than establishing a newer revision.
+The [four-page final team report](../technical_report.pdf), authored and integrated by A, remains the submission report. Its [editable Word copy](../technical_report.docx) is unchanged. E's analysis is supporting material.
 
-## Contents
+## Changes in this delivery
+
+- Replaces the internal title with `Capstone Analysis` and identifies the Custom policy as LA-GDSF.
+- Corrects admission rejection to a strictly lower candidate score, consistent with equality being admitted.
+- Uses four primary policies and 72 deterministic replays; removes CUSTOM_NOADM from the official evaluation description and table.
+- Adds workload characterization: 3000 requests, 21 distinct resources, six clients per trace, request volumes, concentration and oversized counts at 5 MiB.
+- Separates Figures 4 and 5 with adjacent captions; corrects the client/policy figure captions, supplies the student-06 and student-02 latency differences, and narrows the traffic/client conclusions to mixed.
+- Explains 10 MiB convergence using the 19 nonvideo resources totaling 6390784 bytes, and identifies the 1884160-byte PDF relevant to the sequential 1-to-2 MiB change.
+
+These replace several issues recorded for the previous version. Exact measurements remain in [global results](../../evaluation/runs.csv), [client results](../../evaluation/per_client.csv) and [workload characterization](../../evaluation/characterization/).
+
+## Contents and reading notes
 
 | Pages | Main material |
 |---|---|
-| 1-2 | Custom scoring and admission, policy metadata complexity, experiment assumptions |
-| 3 | Six clients on the mixed workload at 5 MiB; unequal latency gains and evictions |
+| 1-2 | LA-GDSF, policy metadata complexity, methodology and workload profiles |
+| 3 | Six clients on mixed at 5 MiB, unequal latency gains and evictions |
 | 4 | Mixed-workload policy trade-offs at 5 MiB and capacity/latency curves |
-| 5-6 | Capacity/hit-ratio/traffic relationships and conclusions |
+| 5-6 | Capacity, hit-ratio and traffic relationships, with conclusions |
 
-The final team report combines these observations with workload characterization, corrected policy rules, complete metric definitions, comparative results, and limitations within the required four pages. Use [technical_report.pdf](../technical_report.pdf) for the report deliverable and [technical_report.docx](../technical_report.docx) for editing.
+The original wording still needs the following interpretation when used as supporting material:
 
-## Reading notes
-
-The analysis uses the provided-workload results. The following clarifications keep its original wording separate from the maintained implementation and final conclusions:
-
-| Location in E's PDF | Clarification |
+| Location | Clarification |
 |---|---|
-| Page 1, victim selection | Victims must cover the **space deficit**, `max(used_bytes + incoming_size - capacity, 0)`. The later paragraph uses this rule; the opening paragraph instead describes covering the full incoming size. |
-| Page 1, admission equality | Reject only when the candidate score is **strictly lower** than the maximum planned-victim score. Equal scores are admitted, as implemented in [Custom](../../cache_simulator/policies/custom.py) and specified in [the maintained design](../../docs/custom_policy.md). |
-| Page 2, five policies versus 72 replays | The official matrix is **3 workloads x 6 capacities x 4 policies = 72**: FIFO, LRU, LFU, CUSTOM. CUSTOM_NOADM belongs to the separate [synthetic ablation](../../supplementary/synthetic/), not these 72 results. |
-| Pages 3-4, captions | Figure 1 shows **mixed at 5 MiB**, six clients, and both hit ratio and latency. Figure 2 compares **four policies**, also on mixed at 5 MiB. |
-| Pages 4-6, scope of conclusions | Custom's lower byte-hit ratio and higher traffic apply to **mixed at 5 MiB**. At that capacity Custom has the highest byte-hit ratio and lowest traffic on sequential and repetitive. All-six-client latency gains likewise describe mixed at 5 MiB. |
-| Page 5, hit ratio versus latency | The metrics need not move in opposite directions: mixed LFU from 1 to 2 MiB drops in both hit ratio (51.23% to 50.13%) and latency (260.27 to 250.73 ms). The identities and origin latencies of hits matter. |
-| Pages 5-6, figures and convergence | The page-5 image contains traffic/hit-ratio and hit-ratio/capacity panels; the Figure 5 caption is separated onto page 6. Convergence is **observed at the tested 10 MiB setting**; the report does not establish 10 MiB as an exact threshold. |
+| Page 1, opening victim-selection explanation | Victims cover the **space deficit**, `max(used_bytes + incoming_size - capacity, 0)`, rather than necessarily the full incoming size. The later paragraph already uses the deficit correctly. |
+| Page 5, hit ratio versus latency | These metrics need not move in opposite directions. Mixed LFU from 1 to 2 MiB drops in both hit ratio (51.23% to 50.13%) and mean response (260.27 to 250.73 ms); identities and origin latencies of hits matter. |
+| Page 6, convergence wording | Convergence is observed at the **tested 10 MiB setting**, rather than establishing 10 MiB as an exact threshold. Mixed client/traffic observations refer to the 5 MiB comparison. |
 
-These are integration notes, not changes to E's original PDF. Exact measurements remain in [global results](../../evaluation/runs.csv), [client results](../../evaluation/per_client.csv), and [workload characterization](../../evaluation/characterization/). Existing [test evidence](../../evaluation/test_report.md) retains its recorded scope; publishing this analysis does not rerun the experiments or tests.
+The maintained [Custom specification](../../docs/custom_policy.md) and final team report provide the integrated interpretation. No simulator code, numerical results or final-report files were changed for this document update.
 
-## File provenance
+## Version provenance
 
-- Contributor and route: E, delivered through Google Drive and manually integrated by A.
-- Original filename: `Capstone Technical Report.pdf`.
-- Repository filename: `reports/analysis/e_experimental_analysis.pdf`.
-- Pages: 6.
-- SHA256: `5c8c6b0cde009e584e46159cf313eab25ca2b08c00e7d3a98412dfa3e6b5ba91`.
-- Checked for publication: December 1, 2026. No simulator algorithms, experiment CSVs, or final-report files were changed for this publication.
+| Version | File | SHA256 |
+|---|---|---|
+| Current December 3 delivery | [Capstone Analysis.pdf](<Capstone Analysis.pdf>) | `129237839fd6e6be1037693d76fe3e80cbd625d4dc9f11be8ce05d30268b3cc9` |
+| Previous version, reviewed November 28 and published December 1 | [Archived experimental analysis](archive/e_experimental_analysis.pdf) | `5c8c6b0cde009e584e46159cf313eab25ca2b08c00e7d3a98412dfa3e6b5ba91` |
+
+Both original PDFs are retained. The earlier [submission check](../../evaluation/submission_check.md) records clean-export program tests and experiment reproduction; this later document update does not represent another full test or experiment run.

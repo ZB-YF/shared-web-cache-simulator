@@ -38,7 +38,7 @@ Use English for material intended for the public repository. Private discussion 
 | B: FIFO/LRU | tests/; docs/b_fifo_lru_review.md | PR #1 review, reference comparison, and five tests |
 | C: LFU/metrics/experiments | tests/; docs/c_lfu_reference_review.md | PR #2 tests/review, PR #3 historical configs, and PR #4 provided-trace LFU analysis/replay evidence |
 | D: Custom design | docs/custom_policy.md; scenario tests; report source material | Accepted design/prototype and existing recorded presentation segment |
-| E: data analysis | reports/analysis/e_experimental_analysis.pdf and its reading notes | Delivered workload/capacity/client interpretation via Drive; original analysis retained separately from A's integrated final report |
+| E: data analysis | reports/analysis/Capstone Analysis.pdf and its reading notes | Delivered workload/capacity/client interpretation via Drive; original analysis retained separately from A's integrated final report |
 
 ## Maintainer integration checklist
 
